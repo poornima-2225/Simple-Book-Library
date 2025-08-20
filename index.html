@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>book</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="navbar">
+        <h1>Book</h1>
+
+    </div>
+    <div class="container">
+        <div class="book">
+            <h2>Rich Dad poor Dad</h2>
+            <h5>Robert</h5>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Excepturi nobis omnis corrupti explicabo error alias velit neque? Illo, nihil dolorum.</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+
+    </div>
+<div class="popup-overlay">
+
+</div>
+<div class="popup-box">
+    <h2>ADD BOOK</h2>
+    <form>
+        <input type="text" placeholder="Book title" id="book-title">
+        <input type="text" placeholder="Book Author" id="book-author">
+        <textarea placeholder="Short Description" id="book-desc"></textarea>
+        <button id="add-p">ADD</button>
+        <button id="cancel-p">CANCEL</button>
+    </form>
+</div>
+
+    <button class="addbutton" id="addpop">+</button>
+
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
